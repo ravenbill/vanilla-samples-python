@@ -9,6 +9,9 @@ import requests
 from config import API_URL, ACCOUNT_ID
 from auth import auth_headers
 
+# NOTE: Templates feature is not yet implemented in Vanilla Esign.
+# This sample demonstrates the planned API design and may change.
+
 
 def list_templates(headers):
     """Fetch envelopes in the 'template' state."""

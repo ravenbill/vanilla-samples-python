@@ -9,6 +9,13 @@ Source: <https://github.com/ravenbill/vanilla-samples-python>
 - Python 3.8+
 - [requests](https://pypi.org/project/requests/) (`pip install requests`)
 
+## Feature Status
+
+Most samples work with the current Vanilla Esign API. The following samples demonstrate **planned features** that are not yet implemented:
+
+- `samples/use_templates.py` — Templates (planned)
+- `samples/bulk_send.py` — Bulk Send (planned)
+
 ## Setup
 
 ```bash
@@ -20,7 +27,7 @@ pip install -r requirements.txt
 Set the required environment variables (or create a `.env` file and source it):
 
 ```bash
-export VANILLA_API_URL="https://api.vanillaforwork.com"   # defaults to http://localhost:4000
+export VANILLA_API_URL="https://demo.ravenbill.com"   # or https://www.ravenbill.com for production
 export VANILLA_EMAIL="you@example.com"
 export VANILLA_PASSWORD="your-password"
 export VANILLA_ACCOUNT_ID="acct_abc123"

@@ -13,6 +13,9 @@ import requests
 from config import API_URL, ACCOUNT_ID
 from auth import auth_headers
 
+# NOTE: Bulk Send feature is not yet implemented in Vanilla Esign.
+# This sample demonstrates the planned API design and may change.
+
 CSV_PATH = os.getenv("CSV_PATH", os.path.join(os.path.dirname(__file__), "..", "data", "recipients.csv"))
 
 
